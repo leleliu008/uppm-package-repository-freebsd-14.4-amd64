@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS Toolkit
 webpage: https://openssl-library.org/
-version: 3.6.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.07/openssl-3.6.2-freebsd-14.4-amd64.release.tar.xz
-bin-sha: 97a92ba7ab5a9ef81426838759668809108c9fd6c97bddd4b9d384c8aad598ca
+version: 4.1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.31/openssl-4.1.1-freebsd-14.4-amd64.release.tar.xz
+bin-sha: 98c92038e2e26a80227ecd02a794c836a9c9d5a97a576fd710e5765e2f2b23f3

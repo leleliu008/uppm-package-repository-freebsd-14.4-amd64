@@ -1,5 +1,5 @@
 summary: base16 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.12.07
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.07/base16-2026.12.07-freebsd-14.4-amd64.release.tar.xz
-bin-sha: 3f943d2dfefdcd60a1c79ba6cfb4144a60accb0abddf9bc738b7fad4b1648b60
+version: 2026.12.31
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.31/base16-2026.12.31-freebsd-14.4-amd64.release.tar.xz
+bin-sha: 5785d0f913d3f01d183a02d901ecb8f5aabf3dab297c14c795998eb0ceeb4066

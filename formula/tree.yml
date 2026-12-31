@@ -1,5 +1,5 @@
 summary: Display directories as trees (with optional color/HTML output)
 webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
-version: 2.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.07/tree-2.2.1-freebsd-14.4-amd64.release.tar.xz
-bin-sha: ced6c186fd9015ae604671ef6c88abdfafc4203fd50aa44232efbc3d34d08140
+version: 2.3.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.31/tree-2.3.2-freebsd-14.4-amd64.release.tar.xz
+bin-sha: 29387b83ea6445d918bc898c695158002b8fbf8349334f9f748cd44c424e6c6c

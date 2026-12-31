@@ -1,5 +1,5 @@
 summary: Macro processing language
 webpage: https://www.gnu.org/software/m4
 version: 1.4.21
-bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.07/gm4-1.4.21-freebsd-14.4-amd64.release.tar.xz
-bin-sha: a061dfa2d8f37277fb898aab5f994667dfa7b61ac8f412fbfd2a0bf5a268aca8
+bin-url: https://github.com/leleliu008/uppm-package-repository-freebsd-14.4-amd64/releases/download/2026.12.31/gm4-1.4.21-freebsd-14.4-amd64.release.tar.xz
+bin-sha: f9eb4524fa6756ec51a62e1a74d58ce08c6c577f6139f4c956d58a546ff90b5a
